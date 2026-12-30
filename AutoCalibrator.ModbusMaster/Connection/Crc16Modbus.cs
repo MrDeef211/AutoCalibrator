@@ -84,7 +84,7 @@ internal static class Crc16Modbus
         return crc;
     }
 
-    public static bool IsValid(ReadOnlySpan<byte> frameWithCrc) => Compute(frame) == 0;
+    public static bool IsValid(ReadOnlySpan<byte> frameWithCrc) => Compute(frameWithCrc) == 0;
 
     public static void Append(Span<byte> destination, ReadOnlySpan<byte> data)
         => BinaryPrimitives.WriteUInt16LittleEndian(destination, Compute(data));
