@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="AutoCalibrator/AutoCalibrator.csproj" />
   <Project Path="AutoCalibrator.ModbusMaster/AutoCalibrator.ModbusMaster.csproj" />
+  <Project Path="AutoCalibrator.ModbusMaster.Tests/AutoCalibrator.ModbusMaster.Tests.csproj" />
   <Project Path="AutoCalibrator.CalibrationProvider/AutoCalibrator.CalibrationProvider.csproj" Id="408bf4b2-2bb5-406d-ace2-8c949a3e50e2" />
   <Project Path="AutoCalibrator.DataProvider/AutoCalibrator.DataProvider.csproj" />
 </Solution>
